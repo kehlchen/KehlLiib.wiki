@@ -2,7 +2,7 @@
 
 - [Documentation index](https://github.com/kehlchen/KehlLiib/wiki/Documentation-Index)
 - [Installation](https://github.com/kehlchen/KehlLiib/wiki/Installation)
-- [Architecture](docs/fundamentals/architecture.md)
+- [Architecture](https://github.com/kehlchen/KehlLiib/wiki/Architecture)
 - [Lifecycle and services](docs/fundamentals/lifecycle-services.md)
 - [Runtime APIs](docs/api/runtime.md)
 - [Developer APIs](docs/api/developer.md)
